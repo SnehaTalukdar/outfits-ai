@@ -40,7 +40,7 @@ input, select {
     border-radius: 6px;
 }
 
-/* BUTTON */
+/* MAIN BUTTON */
 button {
     padding: 12px 25px;
     font-size: 18px;
@@ -66,4 +66,20 @@ button:hover {
     text-decoration: none;
     border-radius: 6px;
     margin-top: 20px;
+}
+
+/* 🔥 NEW: HOME / THANK YOU BUTTON */
+.home-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.home-btn:hover {
+    background: #ddd;
 }

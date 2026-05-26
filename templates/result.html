@@ -2,22 +2,26 @@
 <html>
 <head>
     <title>Result</title>
+
+    <!-- THIS IS CRITICAL -->
     <link rel="stylesheet" href="/static/style.css">
+
 </head>
 
 <body>
 
 <div class="overlay">
 
-<h2>Hello {{ name }} ✨</h2>
+    <h2>Hello {{ name }} ✨</h2>
 
-<p><b>Outfit Type:</b> {{ outfit }}</p>
-<p><b>Hairstyle:</b> {{ hairstyle }}</p>
-<p><b>Accessories:</b> {{ accessories }}</p>
-<p><b>Jewellery:</b> {{ jewellery }}</p>
-<p><b>Footwear:</b> {{ footwear }}</p>
+    <p><b>Outfit Type:</b> {{ outfit }}</p>
+    <p><b>Hairstyle:</b> {{ hairstyle }}</p>
+    <p><b>Accessories:</b> {{ accessories }}</p>
+    <p><b>Jewellery:</b> {{ jewellery }}</p>
+    <p><b>Footwear:</b> {{ footwear }}</p>
 
-<a href="/">Go Home</a>
+    <a class="home-btn" href="/thankyou">Finish</a>
+    <a class="home-btn" href="/">Go Home</a>
 
 </div>
 
