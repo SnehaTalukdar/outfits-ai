@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>AI Outfit Form</title>
+    <title>AI-Inspired Outfit Recommender</title>
     <link rel="stylesheet" href="/static/style.css">
 </head>
 
@@ -9,60 +9,63 @@
 
 <div class="overlay">
 
-<h1>Tell Us About You ✨</h1>
+    <h1>Tell Us About You ✨</h1>
 
-<form action="/result" method="POST">
+    <form action="/result" method="POST">
 
-    <label>Name</label><br>
-    <input name="name" placeholder="Enter your name" required><br>
+        <!-- NAME -->
+        <label>Name</label><br>
+        <input name="name" placeholder="Enter your name" required><br>
 
-    <label>Age</label><br>
-    <input name="age" placeholder="Enter your age" required><br>
+        <!-- AGE -->
+        <label>Age</label><br>
+        <input name="age" placeholder="Enter your age" required><br>
 
-    <!-- GENDER -->
-    <label>Gender</label><br>
-    <select name="gender" required>
-        <option value="" disabled selected>-- Select Gender --</option>
-        <option value="female">Female</option>
-        <option value="male">Male</option>
-        <option value="other">Other</option>
-    </select><br>
+        <!-- GENDER -->
+        <label>Gender</label><br>
+        <select name="gender" required>
+            <option value="" disabled selected>Select Gender</option>
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+            <option value="other">Other</option>
+        </select><br>
 
-    <!-- MOOD -->
-    <label>Mood</label><br>
-    <select name="mood" required>
-        <option value="" disabled selected>-- Select Mood --</option>
-        <option value="happy">Happy</option>
-        <option value="sad">Sad</option>
-        <option value="normal">Normal</option>
-    </select><br>
+        <!-- MOOD -->
+        <label>Mood</label><br>
+        <select name="mood" required>
+            <option value="" disabled selected>Select Mood</option>
+            <option value="happy">Happy</option>
+            <option value="sad">Sad</option>
+            <option value="normal">Normal</option>
+        </select><br>
 
-    <!-- WEATHER -->
-    <label>Weather</label><br>
-    <select name="weather" required>
-        <option value="" disabled selected>-- Select Weather --</option>
-        <option value="sunny">Sunny</option>
-        <option value="rainy">Rainy</option>
-        <option value="winter">Winter</option>
-    </select><br>
+        <!-- WEATHER -->
+        <label>Weather</label><br>
+        <select name="weather" required>
+            <option value="" disabled selected>Select Weather</option>
+            <option value="sunny">Sunny</option>
+            <option value="rainy">Rainy</option>
+            <option value="winter">Winter</option>
+        </select><br>
 
-    <!-- DAY TYPE -->
-    <label>Day Type</label><br>
-    <select name="daytype" required>
-        <option value="" disabled selected>-- Select Day Type --</option>
-        <option value="morning">Morning</option>
-        <option value="afternoon">Afternoon</option>
-        <option value="evening">Evening</option>
-        <option value="night">Night</option>
-    </select><br>
+        <!-- DAY TYPE -->
+        <label>Day Type</label><br>
+        <select name="daytype" required>
+            <option value="" disabled selected>Select Day Type</option>
+            <option value="morning">Morning</option>
+            <option value="afternoon">Afternoon</option>
+            <option value="evening">Evening</option>
+            <option value="night">Night</option>
+        </select><br>
 
-    <!-- OCCASION -->
-    <label>Occasion</label><br>
-    <input name="occasion" placeholder="e.g. wedding, party, casual" required><br>
+        <!-- OCCASION -->
+        <label>Occasion</label><br>
+        <input name="occasion" placeholder="e.g. wedding, party, casual" required><br>
 
-    <button type="submit">Continue</button>
+        <!-- BUTTON -->
+        <button type="submit">Continue</button>
 
-</form>
+    </form>
 
 </div>
 
